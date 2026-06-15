@@ -44,8 +44,13 @@ operations and monthly cost performance.
 - Drill-through capability between summary and detail views
 
 ## About This Project
-Built and maintained as part of my role as Purchasing & Warehouse Coordinator, 
-where I independently designed and implemented this reporting solution 
-to give management better visibility into operations — without prior 
-formal training in Power BI or DAX.# power-bi-operations-dashboard
-Operations dashboard built with Power BI for mining services company
+
+Built and maintained as part of my role as Purchasing & Warehouse Coordinator,
+where I independently designed and implemented this reporting solution
+to give management better visibility into operations — without prior
+formal training in Power BI or DAX.
+
+AI tools (Claude) were used throughout development to accelerate DAX formula 
+design, troubleshoot filter context issues, and structure this documentation — 
+reflecting a practical, modern approach to building efficient solutions with 
+available resources.
