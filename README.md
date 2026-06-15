@@ -32,12 +32,10 @@ operations and monthly cost performance.
 - **SAP ECC** — origin system for purchase order and reservation numbers
 
 ## Screenshots
-*(añade aquí tus capturas — Power BI automáticamente las muestra si las subes 
-a la carpeta del repositorio y las referencias así:)*
 
-![Operations Overview](screenshots/overview.png)
-![Rehabilitation Tracking](screenshots/rehabilitation.png)
-![Cost Analysis](screenshots/cost-analysis.png)
+![Service Requests Dashboard](dashboard-solicitudes.jpg)
+![Rehabilitation Tracking](dashboard-rehabilitaciones.jpg)
+![Cost Analysis](dashboard-costos.jpg)
 
 ## Key Features
 - Dynamic date filtering with custom Calendar table
